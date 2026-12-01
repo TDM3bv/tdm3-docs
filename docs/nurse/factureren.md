@@ -70,7 +70,7 @@ Voorbeeld van een afscoring van profiel A naar T7:
     <kb90omschrijving/>
     <rizivnummerzorgkundige/>
     <naamzorgkundige/>
-    <rizivnummerverpleegkundige>149488014401</rizivnummerverpleegkundige>
+    <rizivnummerverpleegkundige>144444444401</rizivnummerverpleegkundige>
     <ziekenfondscode>322</ziekenfondscode>
     <patientgegevens_id>341</patientgegevens_id>
     <bezoeknummer>1</bezoeknummer>

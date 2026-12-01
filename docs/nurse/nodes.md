@@ -703,7 +703,7 @@ Deze XML heeft 2 patiënten, met per patiënt 1 uitgevoerde zorg en 1 profiel. D
 		<nomenclatuurnummer>423275</nomenclatuurnummer>
 		<pseudocodenummer>000000</pseudocodenummer>
 		<kb90bedrag/>
-		<rizivnummerverpleegkundige>148594426401</rizivnummerverpleegkundige>
+		<rizivnummerverpleegkundige>188888888801</rizivnummerverpleegkundige>
 		<ziekenfondscode/>
 		<patientgegevens_id>1</patientgegevens_id>
 		<bezoeknummer>1</bezoeknummer>
@@ -729,7 +729,7 @@ Deze XML heeft 2 patiënten, met per patiënt 1 uitgevoerde zorg en 1 profiel. D
 		<nomenclatuurnummer>423275</nomenclatuurnummer>
 		<pseudocodenummer>000000</pseudocodenummer>
 		<kb90bedrag/>
-		<rizivnummerverpleegkundige>148946002401</rizivnummerverpleegkundige>
+		<rizivnummerverpleegkundige>177777777701</rizivnummerverpleegkundige>
 		<ziekenfondscode/>
 		<patientgegevens_id>2</patientgegevens_id>
 		<bezoeknummer>1</bezoeknummer>

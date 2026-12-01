@@ -204,7 +204,7 @@ Op basis van de zorgduur van de complexe wondzorgen die dag en de meest recente 
     <nomenclatuurnummer>424351</nomenclatuurnummer>
     <pseudocodenummer>000000</pseudocodenummer>
     <kb90bedrag />
-    <rizivnummerverpleegkundige>146611468408</rizivnummerverpleegkundige>
+    <rizivnummerverpleegkundige>166666666601</rizivnummerverpleegkundige>
     <patientgegevens_id>45</patientgegevens_id>
     <bezoeknummer>1</bezoeknummer>
     <rep_typebestemmeling_id>1</rep_typebestemmeling_id>
@@ -244,7 +244,7 @@ Deze pseudocodes mogen en moeten meekomen als aparte uitgevoerde zorg, volgens d
     <nomenclatuurnummer>000000</nomenclatuurnummer>
     <pseudocodenummer>418574</pseudocodenummer>
     <kb90bedrag />
-    <rizivnummerverpleegkundige>146611468408</rizivnummerverpleegkundige>
+    <rizivnummerverpleegkundige>166666666601</rizivnummerverpleegkundige>
     <patientgegevens_id>45</patientgegevens_id>
     <bezoeknummer>3</bezoeknummer>
     <rep_typebestemmeling_id>1</rep_typebestemmeling_id>
@@ -279,7 +279,7 @@ Voor prestaties waarbij een digitaal verwijsvoorschrift werd gebruikt, moet het 
     <nomenclatuurnummer>000000</nomenclatuurnummer>
     <pseudocodenummer>418574</pseudocodenummer>
     <kb90bedrag />
-    <rizivnummerverpleegkundige>146611468408</rizivnummerverpleegkundige>
+    <rizivnummerverpleegkundige>166666666601</rizivnummerverpleegkundige>
     <patientgegevens_id>45</patientgegevens_id>
     <bezoeknummer>3</bezoeknummer>
     <rep_typebestemmeling_id>1</rep_typebestemmeling_id>
@@ -334,7 +334,7 @@ De zorg staat niet in de nomenclatuur en wordt op voorschrift uitgevoerd bij een
     <remgeld>0</remgeld>
     <nomenclatuurnummer>000000</nomenclatuurnummer>
     <pseudocodenummer>426856</pseudocodenummer>
-    <rizivnummerverpleegkundige>149488014401</rizivnummerverpleegkundige>
+    <rizivnummerverpleegkundige>144444444401</rizivnummerverpleegkundige>
     <patientgegevens_id>341</patientgegevens_id>
     <bezoeknummer>1</bezoeknummer>
     <rep_typebestemmeling_id>1</rep_typebestemmeling_id>
@@ -357,7 +357,7 @@ Het bedrag van 12,50 euro bevat al 21% btw. Er is geen voorschrift.
     <pseudocodenummer>426856</pseudocodenummer>
     <kb90bedrag>12.50</kb90bedrag>
     <kb90omschrijving>Incontinentiemateriaal</kb90omschrijving>
-    <rizivnummerverpleegkundige>149488014401</rizivnummerverpleegkundige>
+    <rizivnummerverpleegkundige>144444444401</rizivnummerverpleegkundige>
     <patientgegevens_id>341</patientgegevens_id>
     <bezoeknummer>1</bezoeknummer>
     <rep_typebestemmeling_id>3</rep_typebestemmeling_id>
@@ -387,7 +387,7 @@ Het bedrag van 12,50 euro bevat al 21% btw. Er is geen voorschrift.
     <pseudocodenummer>426856</pseudocodenummer>
     <kb90bedrag>25.00</kb90bedrag>
     <kb90omschrijving>Begeleiding bij een artsbezoek</kb90omschrijving>
-    <rizivnummerverpleegkundige>149488014401</rizivnummerverpleegkundige>
+    <rizivnummerverpleegkundige>144444444401</rizivnummerverpleegkundige>
     <patientgegevens_id>341</patientgegevens_id>
     <bezoeknummer>1</bezoeknummer>
     <rep_typebestemmeling_id>3</rep_typebestemmeling_id>
