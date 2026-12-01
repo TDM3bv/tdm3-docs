@@ -696,8 +696,8 @@ Deze XML heeft 2 patiënten, met per patiënt 1 uitgevoerde zorg en 1 profiel. D
 		<externeid>23123</externeid>
 		<datumuitvoering>2006-05-01T17:00:00</datumuitvoering>
 		<datumvoorschrift>2006-04-25T00:00:00</datumvoorschrift>
-		<rizivnummervoorschrijver>10765119340</rizivnummervoorschrijver>
-		<naamvoorschrijver>WITTERS KATRIJN</naamvoorschrijver>
+		<rizivnummervoorschrijver>19999999901</rizivnummervoorschrijver>
+		<naamvoorschrijver>ARTS VOORBEELD</naamvoorschrijver>
 		<referentieverwijsvoorschrift>A1B2C3</referentieverwijsvoorschrift>
 		<remgeld/>
 		<nomenclatuurnummer>423275</nomenclatuurnummer>
@@ -722,8 +722,8 @@ Deze XML heeft 2 patiënten, met per patiënt 1 uitgevoerde zorg en 1 profiel. D
 		<externeid>23045</externeid>
 		<datumuitvoering>2006-05-25T18:00:00</datumuitvoering>
 		<datumvoorschrift>2006-05-24T00:00:00</datumvoorschrift>
-		<rizivnummervoorschrijver>17264911340</rizivnummervoorschrijver>
-		<naamvoorschrijver>VOSSEN C</naamvoorschrijver>
+		<rizivnummervoorschrijver>19999999902</rizivnummervoorschrijver>
+		<naamvoorschrijver>ARTS TWEEDE</naamvoorschrijver>
 		<referentieverwijsvoorschrift/>
 		<remgeld/>
 		<nomenclatuurnummer>423275</nomenclatuurnummer>
