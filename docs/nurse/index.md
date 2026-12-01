@@ -29,7 +29,7 @@ De kop van het bestand bestaat uit de nodes [softwarehuis](/nurse/nodes#node-sof
 | **[Wie](/nurse/wie)** | Wie voert de zorg uit? | [vereniging](/nurse/nodes#node-vereniging): de verenigingscode is de praktijk. De zorgverlener: RIZIV-nummers op [uitgevoerdezorg](/nurse/nodes#node-uitgevoerdezorg). |
 | **[Wat](/nurse/wat)** | Welke zorg, bij welke patiënt? | [patientgegevens](/nurse/nodes#node-patientgegevens), [uitgevoerdezorg](/nurse/nodes#node-uitgevoerdezorg), [profielen](/nurse/nodes#node-profielen), [lezingidentiteit](/nurse/nodes#node-lezingidentiteit), [kennisgevingwondzorg](/nurse/nodes#node-kennisgevingwondzorg). Zorg zonder RIZIV-nomenclatuur via 426856 (KB90). |
 | **[Aan wie](/nurse/aan-wie)** | Wie betaalt? | Type bestemmeling, derdebetalergegevens, de patiënt als betaler: remgeld en kanaal van de patiëntfactuur. |
-| **[Hoe](/nurse/hoe)** | Hoe wordt er gefactureerd en aangeleverd? | Type facturering 0, 1, 3 of 5: correcties, herindieningen en crediteringen. Aanlevering per praktijk per maand. |
+| **Hoe** | Hoe wordt er [gefactureerd](/nurse/factureren) en [aangeleverd](/nurse/aanleveren)? | Factureren: type facturering 0, 1, 3 of 5, met correcties, herindieningen en crediteringen. Aanleveren: per praktijk per maand. |
 
 ## Voorbeelden
 

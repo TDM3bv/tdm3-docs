@@ -1,4 +1,4 @@
-// De pagina /nurse/ is opgesplitst in /nurse/wie, /nurse/wat, /nurse/aan-wie en /nurse/hoe.
+// De pagina /nurse/ is opgesplitst in /nurse/wie, /nurse/wat, /nurse/aan-wie, /nurse/factureren en /nurse/aanleveren.
 // Bestaande links naar een anker op /nurse/ (in mails, presentaties, bladwijzers) sturen we door
 // naar de nieuwe plaats. Ook de hernoemde ankers op /nurse/nodes staan hier.
 const nurseIndex: Record<string, string> = {
@@ -11,11 +11,11 @@ const nurseIndex: Record<string, string> = {
   'factuur-aan-patient': '/nurse/aan-wie#factuur-aan-de-patient',
   'factuur-aan-derdebetaler': '/nurse/aan-wie#factuur-aan-een-derdebetaler',
   'remgeld': '/nurse/aan-wie#remgeld',
-  'herindieningen': '/nurse/hoe#herindieningen',
+  'herindieningen': '/nurse/factureren#herindieningen',
   'zorgen-zonder-riziv-nomenclatuur': '/nurse/wat#zorg-zonder-riziv-nomenclatuur-kb90',
   'locatie-veld-bij-node-uitgevoerde-zorg': '/nurse/wat#betrekkelijke-verstrekking-locatie',
   'pijnpompcodes': '/nurse/wat#pijnpompcodes',
-  'het-doorgeven-van-een-afscoring-forfait': '/nurse/hoe#correctie-forfait-afscoring',
+  'het-doorgeven-van-een-afscoring-forfait': '/nurse/factureren#correctie-forfait-afscoring',
   'covid19-crisis-instructies': '/nurse/wat#diabeteseducatie-via-videoconsultatie-covid19',
   'diabeteseducatie-via-videoconsultatie-tijdens-de-covid19-crisis': '/nurse/wat#diabeteseducatie-via-videoconsultatie-covid19',
   'hervorming-wondzorg-nomenclatuur-december-2022': '/nurse/wat#complexe-wondzorg',

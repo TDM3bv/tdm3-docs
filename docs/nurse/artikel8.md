@@ -5,7 +5,7 @@ outline: deep
 
 Deze pagina toont voorbeelden van het prestatiebestand (nurse-xml) voor de facturatie van thuisverpleging volgens artikel 8 van de nomenclatuur. Elk voorbeeld beschrijft een situatie, de XML die de software van de praktijk aanlevert, en wat TDM3 daarna zelf doet.
 
-De gegevens in de voorbeelden zijn fictief. De combinaties van codes, de tijdstippen en de minuten zijn representatief voor de bestanden die TDM3 ontvangt. De voorbeelden tonen enkel de nodes die voor de situatie van belang zijn; de volledige beschrijving staat bij de [nodes](/nurse/nodes), de algemene regels in het [overzicht](/nurse/) en op de pagina's [Wie](/nurse/wie), [Wat](/nurse/wat), [Aan wie](/nurse/aan-wie) en [Hoe](/nurse/hoe). Voor het pilootproject artikel 56, zie [Pilootproject artikel 56](/nurse/artikel56).
+De gegevens in de voorbeelden zijn fictief. De combinaties van codes, de tijdstippen en de minuten zijn representatief voor de bestanden die TDM3 ontvangt. De voorbeelden tonen enkel de nodes die voor de situatie van belang zijn; de volledige beschrijving staat bij de [nodes](/nurse/nodes), de algemene regels in het [overzicht](/nurse/) en op de pagina's [Wie](/nurse/wie), [Wat](/nurse/wat), [Aan wie](/nurse/aan-wie), [Hoe factureren](/nurse/factureren) en [Hoe aanleveren](/nurse/aanleveren). Voor het pilootproject artikel 56, zie [Pilootproject artikel 56](/nurse/artikel56).
 
 ## Afspraken in alle voorbeelden
 
@@ -772,5 +772,5 @@ Na een bezoek van de adviserend geneesheer wordt het profiel van de patiënt afg
 **Wat TDM3 doet**
 
 - TDM3 maakt een correctiefactuur voor het forfait: de oorspronkelijke factuurlijnen worden in min gezet en de nieuwe factuurlijnen in plus.
-- Zie ook [Correctie forfait](/nurse/hoe#correctie-forfait-afscoring).
+- Zie ook [Correctie forfait](/nurse/factureren#correctie-forfait-afscoring).
 - Een correctieforfait is enkel mogelijk bij een profiel dat forfaitdagen draagt (A, B, C, PA, PB, PC) of bij T7 en P7. Anders geeft TDM3 een fout.

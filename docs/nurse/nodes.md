@@ -3,7 +3,7 @@ outline: deep
 ---
 # Nodes
 
-Deze pagina beschrijft alle nodes en elementen van het prestatiebestand. Voor de betekenis in de facturatie, zie [Wie](/nurse/wie), [Wat](/nurse/wat), [Aan wie](/nurse/aan-wie) en [Hoe](/nurse/hoe).
+Deze pagina beschrijft alle nodes en elementen van het prestatiebestand. Voor de betekenis in de facturatie, zie [Wie](/nurse/wie), [Wat](/nurse/wat), [Aan wie](/nurse/aan-wie), [Hoe factureren](/nurse/factureren) en [Hoe aanleveren](/nurse/aanleveren).
 
 ::: tip XSD-schema
 [Download](/schemas/tdm3prestatiebestand.xsd)
@@ -332,7 +332,7 @@ Per zorgverstrekking is er een uitgevoerdezorg node met hierin de volgende gegev
 - **werkgever** (string): In geval van een arbeidsongeval staat hier de naam van de werkgever.
 - **TypeFacturering** (int)
   - 0 = standaard factuur
-  - 1 = herindiening. TDM3 behandelt deze waarde als 0 en bepaalt zelf of het om een herindiening gaat, zie [Herindieningen](/nurse/hoe#herindieningen)
+  - 1 = herindiening. TDM3 behandelt deze waarde als 0 en bepaalt zelf of het om een herindiening gaat, zie [Herindieningen](/nurse/factureren#herindieningen)
   - 3 = kredietnota
   - 5 = correctiefactuur voor forfaits verpleegkundige zorgen wegens declassering na bezoek adviserend geneesheer
 - **rizivnummerzorgkundige** (string): De rizivnummer van de zorgkundige
@@ -618,7 +618,7 @@ Dit formaat wordt als volgt gedefinëerd: JJJJ-MM-DDTHH:MM:SS.
 | --- | --- |
 | `ruraal` | `true` of `false`. De waarden `1`, `0` of een leeg veld worden gelezen als `false`. |
 | `remgeld` | Een geheel getal van 0 tot en met 100, zonder decimalen. Leeg is 0. |
-| `TypeFacturering` | 0, 1, 3 of 5. Weggelaten is 0. Zie [Type facturering](/nurse/hoe#type-facturering). |
+| `TypeFacturering` | 0, 1, 3 of 5. Weggelaten is 0. Zie [Type facturering](/nurse/factureren#type-facturering). |
 | `rep_typebestemmeling_id` | 1 tot en met 6. Weggelaten of 0 is het ziekenfonds. Zie [Type bestemmeling](/nurse/aan-wie#type-bestemmeling). |
 | `bezoeknummer` | 1 tot en met 10. |
 | `kb90bedrag` | Een bedrag met een punt als decimaalteken, bijvoorbeeld 6.25. |

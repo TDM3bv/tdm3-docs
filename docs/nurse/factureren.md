@@ -1,9 +1,9 @@
 ---
 outline: deep
 ---
-# Hoe factureren en aanleveren?
+# Hoe factureren?
 
-Deze pagina beschrijft hoe het pakket correcties, herindieningen en crediteringen doorgeeft, en hoe het bestand bij TDM3 terechtkomt.
+Deze pagina beschrijft hoe het pakket correcties, herindieningen en crediteringen doorgeeft. Hoe het bestand bij TDM3 terechtkomt, staat bij [Hoe aanleveren](/nurse/aanleveren).
 
 ## Type facturering
 
@@ -90,9 +90,3 @@ Voorbeeld van een afscoring van profiel A naar T7:
 ```
 
 Zie ook [voorbeeld 12 van artikel 8](/nurse/artikel8#voorbeeld-12-correctieforfait-na-afscoring-van-het-profiel).
-
-## Aanlevering
-
-- Het pakket levert per praktijk (verenigingscode) en per facturatiemaand normaal gezien één bestand aan. Meerdere bestanden voor dezelfde praktijk en maand mogen: TDM3 voegt ze samen.
-- De node [facturatieperiode](/nurse/nodes#node-facturatieperiode) bevat het jaar en de maand van de verwerking.
-- Het kanaal waarlangs de bestanden bij TDM3 komen (bijvoorbeeld SFTP), spreekt het softwarehuis af met TDM3.

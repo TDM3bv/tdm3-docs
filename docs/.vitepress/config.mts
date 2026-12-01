@@ -31,7 +31,8 @@ export default defineConfig({
             { text: 'Wie voert de zorg uit?', link: '/nurse/wie' },
             { text: 'Wat: zorg bij de patiënt', link: '/nurse/wat' },
             { text: 'Aan wie: de betaler', link: '/nurse/aan-wie' },
-            { text: 'Hoe: factureren en aanleveren', link: '/nurse/hoe' }
+            { text: 'Hoe: factureren', link: '/nurse/factureren' },
+            { text: 'Hoe: aanleveren', link: '/nurse/aanleveren' }
           ]
         },
         {
