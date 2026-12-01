@@ -86,8 +86,7 @@ Sommige prestaties worden gefinancierd buiten artikel 8, via de klassieke nomenc
 - Een [lezingidentiteit](/nurse/nodes#node-lezingidentiteit) komt mee voor elk contact directe zorg bij de patiënt, zoals vandaag.
 - Bij een lezing van de chipkaart zijn `redenmanueleinvoering` en `redengebruikvignet` 0 (niet van toepassing). Beide elementen zijn verplicht in het XSD.
 - `redengebruikvignet` wordt enkel ingevuld bij `typevandrageridentiteitsdocument` = 7 (vignet).
-- `typevandrageridentiteitsdocument` = 0 mag enkel samen met `redenmanueleinvoering` = 7, en enkel voor een prestatiedatum vóór 1/1/2027.
-- Vanaf prestatiedatum 1/1/2027 is `redenmanueleinvoering` bij een manuele invoering 9 (technische overmacht). Een lezing via itsme is geen manuele invoering: `typevanlezingidentiteitsdocument` = A en `redenmanueleinvoering` = 0. Zie [node lezingidentiteit](/nurse/nodes#node-lezingidentiteit).
+- `typevandrageridentiteitsdocument` = 0 mag enkel samen met `redenmanueleinvoering` = 7.
 - Bij directe zorg **op afstand** (locatie 421396) is geen vignet vereist: TDM3 voegt de lezingidentiteit zelf toe.
 
 ## Voorschrift en patiëntprofiel

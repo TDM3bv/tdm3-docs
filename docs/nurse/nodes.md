@@ -502,11 +502,8 @@ De volgende gegevens zijn vereist.
 
 * **externeid** (string): de patientid uit het versturende systeem refererend naar externid van patientgegevens.	Cfr de uitgevoerdezorg node 
 * **patientgegevens_id** (long): De unieke nummer van de patiënt binnen dit bestand. Cfr de uitgevoerdezorg node 
-* **redenmanueleinvoering** (int): de reden van een manuele invoering (`typevanlezingidentiteitsdocument` = 4). Bij elk ander type lezing (1, 2, 3, of A = itsme) is `redenmanueleinvoering` 0.
-    * Mogelijke waardes vanaf prestatiedatum 1/1/2027:
-        - 0 = Niet van toepassing
-        - 9 = Technische overmacht
-    * Mogelijke waardes voor een prestatiedatum vóór 1/1/2027, ook bij een herindiening:
+* **redenmanueleinvoering** (int):
+    * Mogelijke waardes:
         - 0 = Niet van toepassing
         - 1 = Gebruik identiteitsdocument zonder chip
         - 2 = Onbeschikbaarheid kaartlezer
@@ -515,7 +512,6 @@ De volgende gegevens zijn vereist.
         - 5 = Uitgestelde verificatie zonder panne, omdat vergeten werd om het identiteitsdocument in te lezen
         - 6 = Gebrek aan interconnectiviteit tussen software
         - 7 = Rechthebbende bezig geen identiteitsdocument (zoals bedoeld in artikel 3 van het KB 18/09/2015)
-    * Vanaf prestatiedatum 1/1/2027 mogen de waarden 1 tot en met 7 niet meer gebruikt worden door de thuisverpleegkundigen. Zie de factureringsinstructies van het RIZIV, record 52 zone 3.
 * **datumuitvoering** (dateTime): de datum van het bezoek, cfr datumuitvoering veld in uitgevoerdezorg node
 * **bezoeknummer** (long): Nummer van het bezoek. Cfr node uitgevoerdezorg.
 * **datumlezingidentiteitsdocument** (dateTime): datum waarop het identiteitsdocument is ingelezen. Dit element moet steeds ingevuld worden, behalve indien “typevanlezingidentiteitsdocument” = 4 en redenmanueleinvoering = 3.
@@ -529,7 +525,7 @@ De volgende gegevens zijn vereist.
      - A: Elektronische invoering (itsme®)
 *	**typevandrageridentiteitsdocument** (string):
       
-	  0. Geen (enkel wanneer Reden Manuele Invoering = 7, rechthebbende bezig geen identiteitsdocument; enkel voor een prestatiedatum vóór 1/1/2027)
+	  0. Geen (enkel wanneer Reden Manuele Invoering = 7, rechthebbende bezig geen identiteitsdocument)
       1. Belgische elektronische identiteitskaart (of Kids-id)
       2. Elektronische vreemdelingenkaart
       3. Kid-id kaart (*)
