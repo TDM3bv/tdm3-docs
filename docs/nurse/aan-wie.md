@@ -102,7 +102,7 @@ Situatie 2 uit de tabel: een wondzorg op voorschrift en incontinentiemateriaal i
     <externeid>423</externeid>
     <datumuitvoering>2026-02-16T08:00:00</datumuitvoering>
     <datumvoorschrift>2026-02-01T00:00:00</datumvoorschrift>
-    <rizivnummervoorschrijver>10828168004</rizivnummervoorschrijver>
+    <rizivnummervoorschrijver>19999999903</rizivnummervoorschrijver>
     <remgeld>100</remgeld>
     <nomenclatuurnummer>424336</nomenclatuurnummer>
     <rizivnummerverpleegkundige>149488014401</rizivnummerverpleegkundige>
@@ -225,7 +225,7 @@ Een wondzorg na een arbeidsongeval wordt aan de verzekering gefactureerd. De zor
     <externeid>423</externeid>
     <datumuitvoering>2026-02-16T08:00:00</datumuitvoering>
     <datumvoorschrift>2026-02-01T00:00:00</datumvoorschrift>
-    <rizivnummervoorschrijver>10828168004</rizivnummervoorschrijver>
+    <rizivnummervoorschrijver>19999999903</rizivnummervoorschrijver>
     <nomenclatuurnummer>424336</nomenclatuurnummer>
     <rizivnummerverpleegkundige>149488014401</rizivnummerverpleegkundige>
     <patientgegevens_id>341</patientgegevens_id>

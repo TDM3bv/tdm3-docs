@@ -198,7 +198,7 @@ Op basis van de zorgduur van de complexe wondzorgen die dag en de meest recente 
     <datumuitvoering>2022-12-28T09:08:00</datumuitvoering>
     <zorgminuten>45</zorgminuten>
     <datumvoorschrift>2022-12-01T00:00:00</datumvoorschrift>
-    <rizivnummervoorschrijver>10828168004</rizivnummervoorschrijver>
+    <rizivnummervoorschrijver>19999999903</rizivnummervoorschrijver>
     <naamvoorschrijver>Peter Janssens</naamvoorschrijver>
     <remgeld>0</remgeld>
     <nomenclatuurnummer>424351</nomenclatuurnummer>
@@ -238,7 +238,7 @@ Deze pseudocodes mogen en moeten meekomen als aparte uitgevoerde zorg, volgens d
     <externeid>6454</externeid>
     <datumuitvoering>2023-07-01T09:08:00</datumuitvoering>
     <datumvoorschrift>2023-06-25T00:00:00</datumvoorschrift>
-    <rizivnummervoorschrijver>10828168004</rizivnummervoorschrijver>
+    <rizivnummervoorschrijver>19999999903</rizivnummervoorschrijver>
     <naamvoorschrijver>Peter Janssens</naamvoorschrijver>
     <remgeld>0</remgeld>
     <nomenclatuurnummer>000000</nomenclatuurnummer>
@@ -272,7 +272,7 @@ Voor prestaties waarbij een digitaal verwijsvoorschrift werd gebruikt, moet het 
     <externeid>6454</externeid>
     <datumuitvoering>2023-07-01T09:08:00</datumuitvoering>
     <datumvoorschrift>2023-06-25T00:00:00</datumvoorschrift>
-    <rizivnummervoorschrijver>10828168004</rizivnummervoorschrijver>
+    <rizivnummervoorschrijver>19999999903</rizivnummervoorschrijver>
     <naamvoorschrijver>Peter Janssens</naamvoorschrijver>
     <referentieverwijsvoorschrift>A1B2C3</referentieverwijsvoorschrift>
     <remgeld>0</remgeld>
@@ -329,7 +329,7 @@ De zorg staat niet in de nomenclatuur en wordt op voorschrift uitgevoerd bij een
     <externeid>423</externeid>
     <datumuitvoering>2025-04-28T11:00:00</datumuitvoering>
     <datumvoorschrift>2025-04-01T00:00:00</datumvoorschrift>
-    <rizivnummervoorschrijver>10828168004</rizivnummervoorschrijver>
+    <rizivnummervoorschrijver>19999999903</rizivnummervoorschrijver>
     <naamvoorschrijver>Peter Janssens</naamvoorschrijver>
     <remgeld>0</remgeld>
     <nomenclatuurnummer>000000</nomenclatuurnummer>
