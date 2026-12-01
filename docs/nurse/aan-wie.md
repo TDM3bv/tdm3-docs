@@ -38,7 +38,7 @@ TDM3 koppelt de code per praktijk aan de eigen stamgegevens:
 - Bij de patiënt (3) worden de naam en het adres de naam en het adres op de factuur.
 
 ::: info Node betaler
-Met de node `betaler` geef je meer gegevens over een betaler mee, één keer per bestand. Zie [De node betaler](#de-node-betaler).
+Met de optionele node `betaler` geef je extra gegevens over een betaler mee, één keer per bestand. Zie [De node betaler](#de-node-betaler).
 :::
 
 ## Remgeld
@@ -151,7 +151,7 @@ Het veld is optioneel en wordt enkel gebruikt wanneer de factuur niet naar een z
 
 ## De node betaler
 
-De derdebetalervelden op uitgevoerdezorg bevatten weinig gegevens: een code, een naam, een adres en een e-mailadres. Ze staan bovendien op elke zorg opnieuw. De node `betaler` beschrijft een betaler één keer per bestand, met meer gegevens: een KBO- of RIZIV-nummer, een eigen referentie van de betaler, een contactpersoon en het kanaal waarlangs de factuur verstuurd wordt (post, eBox, e-mail of Peppol).
+De node `betaler` is optioneel: ze dient om extra informatie over een betaler mee te geven. De derdebetalervelden op uitgevoerdezorg bevatten weinig gegevens: een code, een naam, een adres en een e-mailadres. Ze staan bovendien op elke zorg opnieuw. De node `betaler` beschrijft een betaler één keer per bestand, met meer gegevens: een KBO- of RIZIV-nummer, een eigen referentie van de betaler, een contactpersoon en het kanaal waarlangs de factuur verstuurd wordt (post, eBox, e-mail of Peppol).
 
 Zonder `betaler` gelden de [derdebetalergegevens](#derdebetalergegevens) op uitgevoerdezorg.
 
