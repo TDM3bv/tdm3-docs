@@ -12,7 +12,6 @@ Vragen van softwarehuizen over het prestatiebestand, met het antwoord van TDM3.
 `bezoeknummer` groepeert de uitgevoerde zorgen die tijdens eenzelfde zitting (bezoek) hebben plaatsgevonden. Het is een volgnummer per patiënt en per dag, van 1 tot en met 10, en geen uniek id in het bestand.
 
 - De [lezingidentiteit](/nurse/nodes#node-lezingidentiteit) wordt gekoppeld op patiënt, datum en bezoeknummer.
-- De volgorde van de basisverstrekkingen (eerste, tweede, derde) volgt het tijdstip in `datumuitvoering`, niet het bezoeknummer.
 
 ## Moet ruraal een string of een boolean zijn?
 
