@@ -42,7 +42,8 @@ const nurseNodes: Record<string, string> = {
 }
 
 function normalize(path: string): string {
-  return path.replace(/\.html$/, '').replace(/\/index$/, '/')
+  const p = path.replace(/\.html$/, '').replace(/\/index$/, '/')
+  return p.length > 1 ? p.replace(/\/$/, '') : p
 }
 
 // Geeft de nieuwe url terug voor een oud anker, of undefined als er niets door te sturen is.
@@ -52,7 +53,7 @@ export function redirectFor(pathname: string, hash: string): string | undefined 
   let anchor = rawAnchor
   try { anchor = decodeURIComponent(rawAnchor) } catch {}
   const path = normalize(pathname)
-  if (path === '/nurse/' || path === '/nurse') return nurseIndex[anchor]
+  if (path === '/nurse') return nurseIndex[anchor]
   if (path === '/nurse/nodes') return nurseNodes[anchor]
   return undefined
 }
