@@ -48,7 +48,9 @@ function normalize(path: string): string {
 // Geeft de nieuwe url terug voor een oud anker, of undefined als er niets door te sturen is.
 export function redirectFor(pathname: string, hash: string): string | undefined {
   if (!hash) return undefined
-  const anchor = decodeURIComponent(hash.replace(/^#/, ''))
+  const rawAnchor = hash.replace(/^#/, '')
+  let anchor = rawAnchor
+  try { anchor = decodeURIComponent(rawAnchor) } catch {}
   const path = normalize(pathname)
   if (path === '/nurse/' || path === '/nurse') return nurseIndex[anchor]
   if (path === '/nurse/nodes') return nurseNodes[anchor]
