@@ -270,7 +270,7 @@ De elementen staan in de volgorde van het XSD-schema.
 
 Dit is een optionele node binnen [pakketgegevens](#node-pakketgegevens) die verwijst naar de derdebetalercode in de uitgevoerdezorg node. De uitleg per type bestemmeling en een voorbeeld staan op [Aan wie](/nurse/aan-wie#de-node-betaler).
 Per unieke derdebetalercode mag er max 1 betaler element meegegeven worden.
-Dit laat toe om extra gegevens mee te geven ikv de facturatie aan niet-ziekefondsen (patienten, medische huizen, ziekenhuizen, verzekeringen, enz)
+Dit laat toe om extra gegevens mee te geven ikv de facturatie aan niet-ziekenfondsen (patiënten, medische huizen, ziekenhuizen, verzekeringen, enz)
 - **externeid**: (string) Het externe id van het versturende systeem.
 - **type** (long): Indicator die aangeeft over welk soort betaler het gaat. Dezelfde codes als het type bestemmeling: 2=verzekering, 3=patiënt, 4=ocmw, 5=medisch huis, 6=zorgorganisatie. Voor het ziekenfonds is er geen betaler-node.
 - **referentienr**: (string) komt overeen met *uitgevoerdezorg.derdebetalercode*.
