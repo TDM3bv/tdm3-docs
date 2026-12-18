@@ -502,8 +502,12 @@ De volgende gegevens zijn vereist.
 
 * **externeid** (string): de patientid uit het versturende systeem refererend naar externid van patientgegevens.	Cfr de uitgevoerdezorg node 
 * **patientgegevens_id** (long): De unieke nummer van de patiënt binnen dit bestand. Cfr de uitgevoerdezorg node 
-* **redenmanueleinvoering** (int):
-    * Mogelijke waardes:
+* **redenmanueleinvoering** (string): de reden van een manuele invoering (`typevanlezingidentiteitsdocument` = 4). Bij elk ander type lezing (1, 2, 3 of A) is de waarde 0.
+    * Mogelijke waardes vanaf prestatiedatum 1/1/2027:
+        - 0 = Niet van toepassing
+        - 9 = Technische overmacht
+        - A = A posteriori verificatie van de identiteit
+    * Mogelijke waardes voor een prestatiedatum vóór 1/1/2027, ook bij een herindiening:
         - 0 = Niet van toepassing
         - 1 = Gebruik identiteitsdocument zonder chip
         - 2 = Onbeschikbaarheid kaartlezer
@@ -512,9 +516,11 @@ De volgende gegevens zijn vereist.
         - 5 = Uitgestelde verificatie zonder panne, omdat vergeten werd om het identiteitsdocument in te lezen
         - 6 = Gebrek aan interconnectiviteit tussen software
         - 7 = Rechthebbende bezig geen identiteitsdocument (zoals bedoeld in artikel 3 van het KB 18/09/2015)
+    * Vanaf prestatiedatum 1/1/2027 zijn de waarden 1 tot en met 7 niet meer toegelaten. De waarden 9 en A bestaan niet voor een oudere prestatiedatum. Bron: factureringsinstructies van het RIZIV, recordtype 52 zone 3.
+    * De waarde A betekent hier iets anders dan bij `typevanlezingidentiteitsdocument` en `typevandrageridentiteitsdocument`, waar A voor itsme® staat. Een lezing via itsme® is geen manuele invoering en krijgt `redenmanueleinvoering` = 0.
 * **datumuitvoering** (dateTime): de datum van het bezoek, cfr datumuitvoering veld in uitgevoerdezorg node
 * **bezoeknummer** (long): Nummer van het bezoek. Cfr node uitgevoerdezorg.
-* **datumlezingidentiteitsdocument** (dateTime): datum waarop het identiteitsdocument is ingelezen. Dit element moet steeds ingevuld worden, behalve indien “typevanlezingidentiteitsdocument” = 4 en redenmanueleinvoering = 3.
+* **datumlezingidentiteitsdocument** (dateTime): datum waarop het identiteitsdocument is ingelezen, of de datum van de manuele invoering. Vanaf prestatiedatum 1/1/2027 moet dit element altijd ingevuld worden. Voor een prestatiedatum vóór 1/1/2027 moet het ingevuld worden, behalve indien “typevanlezingidentiteitsdocument” = 4 en redenmanueleinvoering = 3.
 *	**identificatiepatient** (string): de rijksregisternr, insz van de rechthebbende, cfr patientgegeven node.
 *	**typevanlezingidentiteitsdocument** (string): Mogelijke waardes
       1. Lezing van de chipkaart
@@ -525,7 +531,7 @@ De volgende gegevens zijn vereist.
      - A: Elektronische invoering (itsme®)
 *	**typevandrageridentiteitsdocument** (string):
       
-	  0. Geen (enkel wanneer Reden Manuele Invoering = 7, rechthebbende bezig geen identiteitsdocument)
+	  0. Geen (enkel wanneer Reden Manuele Invoering = 7, rechthebbende bezig geen identiteitsdocument; niet meer toegelaten vanaf prestatiedatum 1/1/2027)
       1. Belgische elektronische identiteitskaart (of Kids-id)
       2. Elektronische vreemdelingenkaart
       3. Kid-id kaart (*)
@@ -547,7 +553,8 @@ De volgende gegevens zijn vereist.
         - 2 = Rechthebbende bezit geen identiteitsdocument
 *	**uurvanlezingidentiteitsdocument** (string): formaat HHmm
     -  Voorbeeld: 1510, 0109, 1305, etc
-    -  dit element moet steeds ingevuld worden, behalve indien **“typevanlezingidentiteitsdocument”** = 4 en **“redenmanueleinvoering”** = 3
+    -  vanaf prestatiedatum 1/1/2027 moet dit element altijd ingevuld worden, ook bij een manuele invoering
+    -  voor een prestatiedatum vóór 1/1/2027 moet dit element ingevuld worden, behalve indien **“typevanlezingidentiteitsdocument”** = 4 en **“redenmanueleinvoering”** = 3
 *	**rizivnummerverstrekker** (string): de rizivnummer van de verstrekker
 *	**serienummervandedrager** (string): Het serienummer van de drager (eID-kaart, …) moet in dit element vermeld worden. Deze zone moet steeds ingevuld worden, ook ingeval van manuele invoering, behalve indien typevandrageridentiteitsdocument  = 7, 8 of 9.
 *	**nummerbewijsstuk** (string): Het nummer van het bewijsstuk afgeleverd aan de patiënt moet in deze zone vermeld worden. Dit hoeft niet ingevuld te worden wanneer de TDM3 Facturatiedienst het bewijsstuk opmaak, dit is dus de standaard situatie!
