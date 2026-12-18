@@ -187,7 +187,7 @@
 						<xs:sequence>
 							<xs:element name="externeid" type="xs:string" minOccurs="1" />
 							<xs:element name="patientgegevens_id" type="xs:long" minOccurs="1" />
-							<xs:element name="redenmanueleinvoering" type="xs:int" minOccurs="1" />
+							<xs:element name="redenmanueleinvoering" type="xs:string" minOccurs="1" />
 							<xs:element name="bezoeknummer" type="xs:long" minOccurs="1" />
 							<xs:element name="datumuitvoering" type="xs:dateTime" minOccurs="1" />
 							<xs:element name="datumlezingidentiteitsdocument" type="emptyDateTime" minOccurs="1" />
